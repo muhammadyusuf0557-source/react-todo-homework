@@ -1,0 +1,17 @@
+{
+    "notes": "Notes",
+    "allNotes": "All Notes",
+    "noNotes": "No notes",
+    "edited": "edited",
+    "edit": "Edit",
+    "delete": "Delete",
+    "addNote": "Add note",
+    "changeNote": "Change note",
+    "cancel": "Cancel",
+    "title": "Title",
+    "text": "Text",
+    "list": "List",
+    "grid": "Grid",
+    "confirmDelete": "Are you sure you want to delete this note?",
+    "min2chars": "Need at least 2 characters in each field"
+}
